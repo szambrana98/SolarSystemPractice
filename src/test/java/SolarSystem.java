@@ -11,5 +11,6 @@ public class SolarSystem {
         Xros.temp="34324k";
         Xros.Color="green";
         Xros.Radius="34234234324miles";
+        String test = "2";
     }
 }
