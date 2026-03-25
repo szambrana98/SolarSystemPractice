@@ -20,6 +20,8 @@ public class SolarSystem {
         Planet2 Dros =new Planet2();
         Dros.radius="324324234miles";
         Dros.color="black";
+
+        String b;
         
 
     }
